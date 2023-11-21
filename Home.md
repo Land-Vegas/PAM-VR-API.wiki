@@ -1,6 +1,6 @@
 ## Index
 
-This documentation is intended for integrating the Whitelabels API from the VR platform. All endpoints are designed to provide user information, obtain the real or bonus balance as the case may be, and execute transactions.
+This documentation is intended for integrating the PAM API from the VR platform. All endpoints are designed to provide user information, obtain the real or bonus balance as the case may be, and execute transactions.
 
 1. [Users](https://github.com/Land-Vegas/PAM-VR-API/wiki/1.-Users)
     1. [Register](https://github.com/Land-Vegas/PAM-VR-API/wiki/1.1.-Register-user)
